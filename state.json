@@ -847,11 +847,11 @@
   "title": "Slow & Strong",
   "coach": "Arina Peciukonienė",
   "week_start": "2026-11-23",
-  "open": false,
-  "full": true,
-  "free": null,
-  "total": null,
-  "bookable": false
+  "open": true,
+  "full": false,
+  "free": 1,
+  "total": 18,
+  "bookable": true
  },
  "2026-12-06|12:00 - 12:49|3276": {
   "date": "2026-12-06",
