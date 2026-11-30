@@ -27,20 +27,6 @@
   "total": null,
   "bookable": false
  },
- "2026-11-23|09:00 - 09:49|2642": {
-  "date": "2026-11-23",
-  "weekday": "Pr",
-  "time": "09:00 - 09:49",
-  "start": "2026-11-23T09:00:00+02:00",
-  "title": "G+ Sculpt",
-  "coach": "Marija Kaščiukienė",
-  "week_start": "2026-11-23",
-  "open": false,
-  "full": true,
-  "free": null,
-  "total": null,
-  "bookable": false
- },
  "2026-11-24|09:00 - 09:49|2618": {
   "date": "2026-11-24",
   "weekday": "An",
@@ -97,20 +83,6 @@
   "total": 18,
   "bookable": true
  },
- "2026-11-23|11:00 - 11:49|2614": {
-  "date": "2026-11-23",
-  "weekday": "Pr",
-  "time": "11:00 - 11:49",
-  "start": "2026-11-23T11:00:00+02:00",
-  "title": "Yoga",
-  "coach": "Kristina Kaminskaitė",
-  "week_start": "2026-11-23",
-  "open": false,
-  "full": false,
-  "free": null,
-  "total": null,
-  "bookable": false
- },
  "2026-11-25|11:00 - 11:49|2615": {
   "date": "2026-11-25",
   "weekday": "Tr",
@@ -131,20 +103,6 @@
   "time": "11:00 - 11:49",
   "start": "2026-11-27T11:00:00+02:00",
   "title": "Yoga",
-  "coach": "Kristina Kaminskaitė",
-  "week_start": "2026-11-23",
-  "open": false,
-  "full": false,
-  "free": null,
-  "total": null,
-  "bookable": false
- },
- "2026-11-23|12:00 - 12:49|2616": {
-  "date": "2026-11-23",
-  "weekday": "Pr",
-  "time": "12:00 - 12:49",
-  "start": "2026-11-23T12:00:00+02:00",
-  "title": "G+ Cardio Strength",
   "coach": "Kristina Kaminskaitė",
   "week_start": "2026-11-23",
   "open": false,
@@ -209,20 +167,6 @@
   "total": null,
   "bookable": false
  },
- "2026-11-23|17:30 - 18:19|2621": {
-  "date": "2026-11-23",
-  "weekday": "Pr",
-  "time": "17:30 - 18:19",
-  "start": "2026-11-23T17:30:00+02:00",
-  "title": "G+ Booty",
-  "coach": "Giedrė Slavinskienė",
-  "week_start": "2026-11-23",
-  "open": false,
-  "full": true,
-  "free": null,
-  "total": null,
-  "bookable": false
- },
  "2026-11-24|17:30 - 18:19|2626": {
   "date": "2026-11-24",
   "weekday": "An",
@@ -279,20 +223,6 @@
   "total": null,
   "bookable": false
  },
- "2026-11-23|18:30 - 19:19|2619": {
-  "date": "2026-11-23",
-  "weekday": "Pr",
-  "time": "18:30 - 19:19",
-  "start": "2026-11-23T18:30:00+02:00",
-  "title": "Slow & Strong",
-  "coach": "Giedrė Slavinskienė",
-  "week_start": "2026-11-23",
-  "open": false,
-  "full": true,
-  "free": null,
-  "total": null,
-  "bookable": false
- },
  "2026-11-24|18:30 - 19:19|2893": {
   "date": "2026-11-24",
   "weekday": "An",
@@ -342,20 +272,6 @@
   "start": "2026-11-27T18:30:00+02:00",
   "title": "Slow & Strong",
   "coach": "Marija Kaščiukienė",
-  "week_start": "2026-11-23",
-  "open": false,
-  "full": true,
-  "free": null,
-  "total": null,
-  "bookable": false
- },
- "2026-11-23|19:30 - 20:19|2620": {
-  "date": "2026-11-23",
-  "weekday": "Pr",
-  "time": "19:30 - 20:19",
-  "start": "2026-11-23T19:30:00+02:00",
-  "title": "G+ Sculpt",
-  "coach": "Giedrė Slavinskienė",
   "week_start": "2026-11-23",
   "open": false,
   "full": true,
