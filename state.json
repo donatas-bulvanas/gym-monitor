@@ -401,7 +401,7 @@
   "week_start": "2026-11-30",
   "open": true,
   "full": false,
-  "free": 7,
+  "free": 6,
   "total": 18,
   "bookable": true
  },
@@ -415,7 +415,7 @@
   "week_start": "2026-11-30",
   "open": true,
   "full": false,
-  "free": 13,
+  "free": 12,
   "total": 18,
   "bookable": true
  },
@@ -457,7 +457,7 @@
   "week_start": "2026-11-30",
   "open": true,
   "full": false,
-  "free": 11,
+  "free": 10,
   "total": 18,
   "bookable": true
  },
@@ -513,7 +513,7 @@
   "week_start": "2026-11-30",
   "open": true,
   "full": false,
-  "free": 8,
+  "free": 9,
   "total": 18,
   "bookable": true
  },
@@ -525,11 +525,11 @@
   "title": "G+ Sculpt",
   "coach": "Marija Kaščiukienė",
   "week_start": "2026-11-30",
-  "open": true,
-  "full": false,
-  "free": 1,
-  "total": 18,
-  "bookable": true
+  "open": false,
+  "full": true,
+  "free": null,
+  "total": null,
+  "bookable": false
  },
  "2026-12-04|12:00 - 12:49|2616": {
   "date": "2026-12-04",
@@ -569,7 +569,7 @@
   "week_start": "2026-11-30",
   "open": true,
   "full": false,
-  "free": 2,
+  "free": 1,
   "total": 18,
   "bookable": true
  },
@@ -595,11 +595,11 @@
   "title": "G+ Booty",
   "coach": "Žaneta Verkauskė",
   "week_start": "2026-11-30",
-  "open": true,
-  "full": false,
-  "free": 2,
-  "total": 18,
-  "bookable": true
+  "open": false,
+  "full": true,
+  "free": null,
+  "total": null,
+  "bookable": false
  },
  "2026-12-04|17:30 - 18:19|2642": {
   "date": "2026-12-04",
@@ -667,7 +667,7 @@
   "week_start": "2026-11-30",
   "open": true,
   "full": false,
-  "free": 14,
+  "free": 3,
   "total": 18,
   "bookable": true
  },
@@ -709,7 +709,7 @@
   "week_start": "2026-11-30",
   "open": true,
   "full": false,
-  "free": 1,
+  "free": 2,
   "total": 18,
   "bookable": true
  },
@@ -735,11 +735,11 @@
   "title": "G+ Mobility",
   "coach": "Žaneta Verkauskė",
   "week_start": "2026-11-30",
-  "open": false,
+  "open": true,
   "full": false,
-  "free": 18,
+  "free": 7,
   "total": 18,
-  "bookable": false
+  "bookable": true
  },
  "2026-11-29|12:00 - 12:49|3079": {
   "date": "2026-11-29",
