@@ -1,32 +1,4 @@
 {
- "2026-11-26|08:00 - 08:49|2615": {
-  "date": "2026-11-26",
-  "weekday": "Kt",
-  "time": "08:00 - 08:49",
-  "start": "2026-11-26T08:00:00+02:00",
-  "title": "Power Pilates",
-  "coach": "Kristina Kaminskaitė",
-  "week_start": "2026-11-23",
-  "open": false,
-  "full": false,
-  "free": null,
-  "total": null,
-  "bookable": false
- },
- "2026-11-26|09:00 - 09:49|2616": {
-  "date": "2026-11-26",
-  "weekday": "Kt",
-  "time": "09:00 - 09:49",
-  "start": "2026-11-26T09:00:00+02:00",
-  "title": "G+ Cardio Strength",
-  "coach": "Kristina Kaminskaitė",
-  "week_start": "2026-11-23",
-  "open": false,
-  "full": false,
-  "free": null,
-  "total": null,
-  "bookable": false
- },
  "2026-11-27|09:00 - 09:49|3130": {
   "date": "2026-11-27",
   "weekday": "Pn",
@@ -55,20 +27,6 @@
   "total": null,
   "bookable": false
  },
- "2026-11-26|12:00 - 12:49|2642": {
-  "date": "2026-11-26",
-  "weekday": "Kt",
-  "time": "12:00 - 12:49",
-  "start": "2026-11-26T12:00:00+02:00",
-  "title": "G+ Sculpt",
-  "coach": "Marija Kaščiukienė",
-  "week_start": "2026-11-23",
-  "open": false,
-  "full": true,
-  "free": null,
-  "total": null,
-  "bookable": false
- },
  "2026-11-27|12:00 - 12:49|2616": {
   "date": "2026-11-27",
   "weekday": "Pn",
@@ -79,20 +37,6 @@
   "week_start": "2026-11-23",
   "open": false,
   "full": false,
-  "free": null,
-  "total": null,
-  "bookable": false
- },
- "2026-11-26|17:30 - 18:19|2823": {
-  "date": "2026-11-26",
-  "weekday": "Kt",
-  "time": "17:30 - 18:19",
-  "start": "2026-11-26T17:30:00+02:00",
-  "title": "G+ Booty",
-  "coach": "Žaneta Verkauskė",
-  "week_start": "2026-11-23",
-  "open": false,
-  "full": true,
   "free": null,
   "total": null,
   "bookable": false
@@ -111,20 +55,6 @@
   "total": null,
   "bookable": false
  },
- "2026-11-26|18:30 - 19:19|2625": {
-  "date": "2026-11-26",
-  "weekday": "Kt",
-  "time": "18:30 - 19:19",
-  "start": "2026-11-26T18:30:00+02:00",
-  "title": "G+ Pump",
-  "coach": "Žaneta Verkauskė",
-  "week_start": "2026-11-23",
-  "open": false,
-  "full": false,
-  "free": null,
-  "total": null,
-  "bookable": false
- },
  "2026-11-27|18:30 - 19:19|2643": {
   "date": "2026-11-27",
   "weekday": "Pn",
@@ -132,20 +62,6 @@
   "start": "2026-11-27T18:30:00+02:00",
   "title": "Slow & Strong",
   "coach": "Marija Kaščiukienė",
-  "week_start": "2026-11-23",
-  "open": false,
-  "full": true,
-  "free": null,
-  "total": null,
-  "bookable": false
- },
- "2026-11-26|19:30 - 20:19|2624": {
-  "date": "2026-11-26",
-  "weekday": "Kt",
-  "time": "19:30 - 20:19",
-  "start": "2026-11-26T19:30:00+02:00",
-  "title": "G+ Mobility",
-  "coach": "Žaneta Verkauskė",
   "week_start": "2026-11-23",
   "open": false,
   "full": true,
@@ -261,7 +177,7 @@
   "week_start": "2026-11-30",
   "open": true,
   "full": false,
-  "free": 1,
+  "free": 2,
   "total": 18,
   "bookable": true
  },
