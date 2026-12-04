@@ -922,5 +922,33 @@
   "free": 18,
   "total": 18,
   "bookable": false
+ },
+ "2026-12-12|12:00 - 12:49|2753": {
+  "date": "2026-12-12",
+  "weekday": "Št",
+  "time": "12:00 - 12:49",
+  "start": "2026-12-12T12:00:00+02:00",
+  "title": "G+ Cardio Strength",
+  "coach": "Gerda Markevičiūtė",
+  "week_start": "2026-12-07",
+  "open": false,
+  "full": false,
+  "free": 18,
+  "total": 18,
+  "bookable": false
+ },
+ "2026-12-13|12:00 - 12:49|2643": {
+  "date": "2026-12-13",
+  "weekday": "Sk",
+  "time": "12:00 - 12:49",
+  "start": "2026-12-13T12:00:00+02:00",
+  "title": "Slow & Strong",
+  "coach": "Marija Kaščiukienė",
+  "week_start": "2026-12-07",
+  "open": false,
+  "full": false,
+  "free": 18,
+  "total": 18,
+  "bookable": false
  }
 }
