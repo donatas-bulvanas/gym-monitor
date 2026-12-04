@@ -27,6 +27,8 @@ BASE_PARAMS = {
 WEEKS = int(os.getenv("WEEKS", "2"))
 # Neprivaloma: ONLY="sculpt,booty" siųs pranešimus tik apie tokius pavadinimus
 ONLY = [s.strip().lower() for s in os.getenv("ONLY", "").split(",") if s.strip()]
+# Pranešimai tik apie treniruotes, prasidedančias nuo šios valandos (12 = nuo 12:00)
+MIN_START_HOUR = int(os.getenv("MIN_START_HOUR", "12"))
 REG_HOURS = 52  # registracija atsidaro likus 52 val.
 STATE_FILE = "state.json"
 DAYS = ["Pr", "An", "Tr", "Kt", "Pn", "Št", "Sk"]
@@ -100,6 +102,8 @@ def compute_events(old, current, now):
     opened, freed = [], []
     for k, v in current.items():
         if not v["bookable"] or not is_future(v, now):
+            continue
+        if v["start"] and datetime.fromisoformat(v["start"]).hour < MIN_START_HOUR:
             continue
         if ONLY and not any(s in v["title"].lower() for s in ONLY):
             continue
