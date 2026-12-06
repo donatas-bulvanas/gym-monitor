@@ -469,11 +469,11 @@
   "title": "G+ Sculpt",
   "coach": "Marija Kaščiukienė",
   "week_start": "2026-12-07",
-  "open": true,
-  "full": false,
-  "free": 1,
-  "total": 18,
-  "bookable": true
+  "open": false,
+  "full": true,
+  "free": null,
+  "total": null,
+  "bookable": false
  },
  "2026-12-08|09:00 - 09:49|2618": {
   "date": "2026-12-08",
@@ -807,7 +807,7 @@
   "week_start": "2026-12-07",
   "open": true,
   "full": false,
-  "free": 5,
+  "free": 6,
   "total": 18,
   "bookable": true
  },
