@@ -539,11 +539,11 @@
   "title": "Power Pilates",
   "coach": "Kristina Kaminskaitė",
   "week_start": "2026-12-07",
-  "open": false,
+  "open": true,
   "full": false,
   "free": 18,
   "total": 18,
-  "bookable": false
+  "bookable": true
  },
  "2026-12-11|11:00 - 11:49|2614": {
   "date": "2026-12-11",
