@@ -485,7 +485,7 @@
   "week_start": "2026-12-07",
   "open": true,
   "full": false,
-  "free": 17,
+  "free": 16,
   "total": 18,
   "bookable": true
  },
@@ -595,11 +595,11 @@
   "title": "G+ Booty",
   "coach": "Kristina Kaminskaitė",
   "week_start": "2026-12-07",
-  "open": false,
+  "open": true,
   "full": false,
   "free": 18,
   "total": 18,
-  "bookable": false
+  "bookable": true
  },
  "2026-12-10|12:00 - 12:49|2642": {
   "date": "2026-12-10",
