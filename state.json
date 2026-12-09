@@ -385,11 +385,11 @@
   "title": "Yoga",
   "coach": "Kristina Kaminskaitė",
   "week_start": "2026-12-07",
-  "open": false,
+  "open": true,
   "full": false,
   "free": 18,
   "total": 18,
-  "bookable": false
+  "bookable": true
  },
  "2026-12-07|12:00 - 12:49|2616": {
   "date": "2026-12-07",
