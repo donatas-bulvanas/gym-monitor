@@ -373,7 +373,7 @@
   "week_start": "2026-12-07",
   "open": true,
   "full": false,
-  "free": 8,
+  "free": 7,
   "total": 18,
   "bookable": true
  },
@@ -581,11 +581,11 @@
   "title": "G+ Cardio Strength",
   "coach": "Gerda Markevičiūtė",
   "week_start": "2026-12-07",
-  "open": false,
-  "full": true,
-  "free": null,
-  "total": null,
-  "bookable": false
+  "open": true,
+  "full": false,
+  "free": 1,
+  "total": 18,
+  "bookable": true
  },
  "2026-12-13|12:00 - 12:49|2643": {
   "date": "2026-12-13",
