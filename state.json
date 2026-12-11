@@ -922,5 +922,33 @@
   "free": 18,
   "total": 18,
   "bookable": false
+ },
+ "2026-12-19|12:00 - 12:49|2753": {
+  "date": "2026-12-19",
+  "weekday": "Št",
+  "time": "12:00 - 12:49",
+  "start": "2026-12-19T12:00:00+02:00",
+  "title": "G+ Cardio Strength",
+  "coach": "Gerda Markevičiūtė",
+  "week_start": "2026-12-14",
+  "open": false,
+  "full": false,
+  "free": 18,
+  "total": 18,
+  "bookable": false
+ },
+ "2026-12-20|12:00 - 12:49|3276": {
+  "date": "2026-12-20",
+  "weekday": "Sk",
+  "time": "12:00 - 12:49",
+  "start": "2026-12-20T12:00:00+02:00",
+  "title": "G+ Sculpt",
+  "coach": "Gabrielė Mikulskytė - Blažienė",
+  "week_start": "2026-12-14",
+  "open": false,
+  "full": false,
+  "free": 18,
+  "total": 18,
+  "bookable": false
  }
 }
