@@ -359,7 +359,7 @@
   "week_start": "2026-12-07",
   "open": true,
   "full": false,
-  "free": 2,
+  "free": 1,
   "total": 18,
   "bookable": true
  },
@@ -429,7 +429,7 @@
   "week_start": "2026-12-07",
   "open": true,
   "full": false,
-  "free": 1,
+  "free": 2,
   "total": 18,
   "bookable": true
  },
@@ -511,11 +511,11 @@
   "title": "Slow & Strong",
   "coach": "Marija Kaščiukienė",
   "week_start": "2026-12-07",
-  "open": false,
-  "full": true,
-  "free": null,
-  "total": null,
-  "bookable": false
+  "open": true,
+  "full": false,
+  "free": 1,
+  "total": 18,
+  "bookable": true
  },
  "2026-12-15|08:00 - 08:49|2614": {
   "date": "2026-12-15",
