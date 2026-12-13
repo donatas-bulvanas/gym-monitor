@@ -611,7 +611,7 @@
   "week_start": "2026-12-14",
   "open": true,
   "full": false,
-  "free": 13,
+  "free": 12,
   "total": 18,
   "bookable": true
  },
@@ -681,7 +681,7 @@
   "week_start": "2026-12-14",
   "open": true,
   "full": false,
-  "free": 6,
+  "free": 4,
   "total": 18,
   "bookable": true
  },
@@ -819,11 +819,11 @@
   "title": "G+ Mobility",
   "coach": "Žaneta Verkauskė",
   "week_start": "2026-12-14",
-  "open": false,
+  "open": true,
   "full": false,
-  "free": 18,
+  "free": 17,
   "total": 18,
-  "bookable": false
+  "bookable": true
  },
  "2026-12-16|19:30 - 20:19|2620": {
   "date": "2026-12-16",
