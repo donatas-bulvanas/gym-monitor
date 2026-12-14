@@ -541,7 +541,7 @@
   "week_start": "2026-12-14",
   "open": true,
   "full": false,
-  "free": 15,
+  "free": 14,
   "total": 18,
   "bookable": true
  },
@@ -651,11 +651,11 @@
   "title": "G+ Booty",
   "coach": "Giedrė Slavinskienė",
   "week_start": "2026-12-14",
-  "open": false,
-  "full": true,
-  "free": null,
-  "total": null,
-  "bookable": false
+  "open": true,
+  "full": false,
+  "free": 1,
+  "total": 18,
+  "bookable": true
  },
  "2026-12-15|17:30 - 18:19|2626": {
   "date": "2026-12-15",
@@ -791,11 +791,11 @@
   "title": "G+ Sculpt",
   "coach": "Giedrė Slavinskienė",
   "week_start": "2026-12-14",
-  "open": false,
-  "full": true,
-  "free": null,
-  "total": null,
-  "bookable": false
+  "open": true,
+  "full": false,
+  "free": 1,
+  "total": 18,
+  "bookable": true
  },
  "2026-12-15|19:30 - 20:19|2624": {
   "date": "2026-12-15",
