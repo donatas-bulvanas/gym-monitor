@@ -539,11 +539,11 @@
   "title": "Yoga",
   "coach": "Kristina Kaminskaitė",
   "week_start": "2026-12-14",
-  "open": true,
+  "open": false,
   "full": false,
-  "free": 14,
-  "total": 18,
-  "bookable": true
+  "free": null,
+  "total": null,
+  "bookable": false
  },
  "2026-12-16|11:00 - 11:49|2615": {
   "date": "2026-12-16",
@@ -597,7 +597,7 @@
   "week_start": "2026-12-14",
   "open": true,
   "full": false,
-  "free": 4,
+  "free": 3,
   "total": 18,
   "bookable": true
  },
@@ -653,7 +653,7 @@
   "week_start": "2026-12-14",
   "open": true,
   "full": false,
-  "free": 1,
+  "free": 2,
   "total": 18,
   "bookable": true
  },
@@ -791,11 +791,11 @@
   "title": "G+ Sculpt",
   "coach": "Giedrė Slavinskienė",
   "week_start": "2026-12-14",
-  "open": true,
-  "full": false,
-  "free": 1,
-  "total": 18,
-  "bookable": true
+  "open": false,
+  "full": true,
+  "free": null,
+  "total": null,
+  "bookable": false
  },
  "2026-12-15|19:30 - 20:19|2624": {
   "date": "2026-12-15",
