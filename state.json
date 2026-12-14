@@ -485,7 +485,7 @@
   "week_start": "2026-12-14",
   "open": true,
   "full": false,
-  "free": 10,
+  "free": 9,
   "total": 18,
   "bookable": true
  },
@@ -653,7 +653,7 @@
   "week_start": "2026-12-14",
   "open": true,
   "full": false,
-  "free": 2,
+  "free": 3,
   "total": 18,
   "bookable": true
  },
@@ -681,7 +681,7 @@
   "week_start": "2026-12-14",
   "open": true,
   "full": false,
-  "free": 6,
+  "free": 5,
   "total": 18,
   "bookable": true
  },
@@ -723,7 +723,7 @@
   "week_start": "2026-12-14",
   "open": true,
   "full": false,
-  "free": 1,
+  "free": 2,
   "total": 18,
   "bookable": true
  },
@@ -751,7 +751,7 @@
   "week_start": "2026-12-14",
   "open": true,
   "full": false,
-  "free": 3,
+  "free": 4,
   "total": 18,
   "bookable": true
  },
