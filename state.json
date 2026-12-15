@@ -527,7 +527,7 @@
   "week_start": "2026-12-14",
   "open": true,
   "full": false,
-  "free": 12,
+  "free": 11,
   "total": 18,
   "bookable": true
  },
@@ -541,7 +541,7 @@
   "week_start": "2026-12-14",
   "open": true,
   "full": false,
-  "free": 8,
+  "free": 7,
   "total": 18,
   "bookable": true
  },
@@ -611,7 +611,7 @@
   "week_start": "2026-12-14",
   "open": true,
   "full": false,
-  "free": 4,
+  "free": 3,
   "total": 18,
   "bookable": true
  },
