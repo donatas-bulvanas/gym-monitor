@@ -373,7 +373,7 @@
   "week_start": "2026-12-14",
   "open": true,
   "full": false,
-  "free": 18,
+  "free": 17,
   "total": 18,
   "bookable": true
  },
@@ -399,11 +399,11 @@
   "title": "G+ Sculpt",
   "coach": "Kristina Kaminskaitė",
   "week_start": "2026-12-14",
-  "open": true,
+  "open": false,
   "full": false,
-  "free": 13,
-  "total": 18,
-  "bookable": true
+  "free": null,
+  "total": null,
+  "bookable": false
  },
  "2026-12-16|09:00 - 09:49|3131": {
   "date": "2026-12-16",
