@@ -611,7 +611,7 @@
   "week_start": "2026-12-14",
   "open": true,
   "full": false,
-  "free": 10,
+  "free": 9,
   "total": 18,
   "bookable": true
  },
@@ -651,11 +651,11 @@
   "title": "G+ Sculpt",
   "coach": "Žaneta Verkauskė",
   "week_start": "2026-12-14",
-  "open": true,
-  "full": false,
-  "free": 1,
-  "total": 18,
-  "bookable": true
+  "open": false,
+  "full": true,
+  "free": null,
+  "total": null,
+  "bookable": false
  },
  "2026-12-16|18:30 - 19:19|2619": {
   "date": "2026-12-16",
@@ -679,11 +679,11 @@
   "title": "G+ Pump",
   "coach": "Žaneta Verkauskė",
   "week_start": "2026-12-14",
-  "open": false,
+  "open": true,
   "full": false,
   "free": 18,
   "total": 18,
-  "bookable": false
+  "bookable": true
  },
  "2026-12-18|18:30 - 19:19|2643": {
   "date": "2026-12-18",
