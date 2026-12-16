@@ -511,11 +511,11 @@
   "title": "G+ Cardio Strength",
   "coach": "Giedrė Slavinskienė",
   "week_start": "2026-12-14",
-  "open": true,
+  "open": false,
   "full": false,
-  "free": 1,
-  "total": 18,
-  "bookable": true
+  "free": null,
+  "total": null,
+  "bookable": false
  },
  "2026-12-17|17:30 - 18:19|2823": {
   "date": "2026-12-17",
@@ -597,7 +597,7 @@
   "week_start": "2026-12-14",
   "open": true,
   "full": false,
-  "free": 1,
+  "free": 2,
   "total": 18,
   "bookable": true
  },
