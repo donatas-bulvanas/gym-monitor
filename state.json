@@ -1,18 +1,4 @@
 {
- "2026-12-12|12:00 - 12:49|2753": {
-  "date": "2026-12-12",
-  "weekday": "Št",
-  "time": "12:00 - 12:49",
-  "start": "2026-12-12T12:00:00+02:00",
-  "title": "G+ Cardio Strength",
-  "coach": "Gerda Markevičiūtė",
-  "week_start": "2026-12-07",
-  "open": false,
-  "full": false,
-  "free": null,
-  "total": null,
-  "bookable": false
- },
  "2026-12-13|12:00 - 12:49|2643": {
   "date": "2026-12-13",
   "weekday": "Sk",
