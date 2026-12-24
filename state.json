@@ -698,5 +698,19 @@
   "free": 18,
   "total": 18,
   "bookable": false
+ },
+ "2026-12-28|11:00 - 11:49|3385": {
+  "date": "2026-12-28",
+  "weekday": "Pr",
+  "time": "11:00 - 11:49",
+  "start": "2026-12-28T11:00:00+02:00",
+  "title": "Yoga",
+  "coach": "Austėja Serbentaitė",
+  "week_start": "2026-12-28",
+  "open": false,
+  "full": false,
+  "free": 18,
+  "total": 18,
+  "bookable": false
  }
 }
