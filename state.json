@@ -712,5 +712,47 @@
   "free": 18,
   "total": 18,
   "bookable": false
+ },
+ "2026-12-29|17:30 - 18:19|2622": {
+  "date": "2026-12-29",
+  "weekday": "An",
+  "time": "17:30 - 18:19",
+  "start": "2026-12-29T17:30:00+02:00",
+  "title": "G+ Cardio Strength",
+  "coach": "Giedrė Slavinskienė",
+  "week_start": "2026-12-28",
+  "open": false,
+  "full": false,
+  "free": 18,
+  "total": 18,
+  "bookable": false
+ },
+ "2026-12-29|18:30 - 19:19|2620": {
+  "date": "2026-12-29",
+  "weekday": "An",
+  "time": "18:30 - 19:19",
+  "start": "2026-12-29T18:30:00+02:00",
+  "title": "G+ Sculpt",
+  "coach": "Giedrė Slavinskienė",
+  "week_start": "2026-12-28",
+  "open": false,
+  "full": false,
+  "free": 18,
+  "total": 18,
+  "bookable": false
+ },
+ "2026-12-29|19:30 - 20:19|2698": {
+  "date": "2026-12-29",
+  "weekday": "An",
+  "time": "19:30 - 20:19",
+  "start": "2026-12-29T19:30:00+02:00",
+  "title": "G+ Mobility",
+  "coach": "Giedrė Slavinskienė",
+  "week_start": "2026-12-28",
+  "open": false,
+  "full": false,
+  "free": 18,
+  "total": 18,
+  "bookable": false
  }
 }
