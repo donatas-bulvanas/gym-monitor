@@ -637,11 +637,11 @@
   "title": "Yoga",
   "coach": "Austėja Serbentaitė",
   "week_start": "2026-12-28",
-  "open": false,
+  "open": true,
   "full": false,
   "free": 18,
   "total": 18,
-  "bookable": false
+  "bookable": true
  },
  "2026-12-29|17:30 - 18:19|2622": {
   "date": "2026-12-29",
