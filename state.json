@@ -457,7 +457,7 @@
   "week_start": "2026-12-28",
   "open": true,
   "full": false,
-  "free": 6,
+  "free": 5,
   "total": 18,
   "bookable": true
  },
@@ -567,11 +567,11 @@
   "title": "G+ Sculpt",
   "coach": "Giedrė Slavinskienė",
   "week_start": "2026-12-28",
-  "open": false,
+  "open": true,
   "full": false,
-  "free": 18,
+  "free": 8,
   "total": 18,
-  "bookable": false
+  "bookable": true
  },
  "2026-12-29|19:30 - 20:19|2624": {
   "date": "2026-12-29",
