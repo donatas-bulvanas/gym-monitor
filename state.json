@@ -317,7 +317,7 @@
   "week_start": "2026-12-28",
   "open": true,
   "full": false,
-  "free": 15,
+  "free": 14,
   "total": 18,
   "bookable": true
  },
@@ -651,11 +651,11 @@
   "title": "G+ Mobility",
   "coach": "Giedrė Slavinskienė",
   "week_start": "2026-12-28",
-  "open": true,
-  "full": false,
-  "free": 1,
-  "total": 18,
-  "bookable": true
+  "open": false,
+  "full": true,
+  "free": null,
+  "total": null,
+  "bookable": false
  },
  "2027-01-05|08:00 - 08:49|2614": {
   "date": "2027-01-05",
