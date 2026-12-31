@@ -810,5 +810,19 @@
   "free": 18,
   "total": 18,
   "bookable": false
+ },
+ "2027-01-09|12:00 - 12:49|2753": {
+  "date": "2027-01-09",
+  "weekday": "Št",
+  "time": "12:00 - 12:49",
+  "start": "2027-01-09T12:00:00+02:00",
+  "title": "G+ Cardio Strength",
+  "coach": "Gerda Markevičiūtė",
+  "week_start": "2027-01-04",
+  "open": false,
+  "full": false,
+  "free": 18,
+  "total": 18,
+  "bookable": false
  }
 }
