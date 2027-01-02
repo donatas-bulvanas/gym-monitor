@@ -623,11 +623,11 @@
   "title": "G+ Booty",
   "coach": "Giedrė Slavinskienė",
   "week_start": "2027-01-04",
-  "open": true,
-  "full": false,
-  "free": 3,
-  "total": 18,
-  "bookable": true
+  "open": false,
+  "full": true,
+  "free": null,
+  "total": null,
+  "bookable": false
  },
  "2027-01-05|17:30 - 18:19|2626": {
   "date": "2027-01-05",
