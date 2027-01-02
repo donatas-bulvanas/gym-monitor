@@ -553,11 +553,11 @@
   "title": "G+ Cardio Strength",
   "coach": "Kristina Kaminskaitė",
   "week_start": "2027-01-04",
-  "open": false,
+  "open": true,
   "full": false,
   "free": 18,
   "total": 18,
-  "bookable": false
+  "bookable": true
  },
  "2027-01-05|12:00 - 12:49|2642": {
   "date": "2027-01-05",
